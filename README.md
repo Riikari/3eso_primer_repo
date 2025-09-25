@@ -10,7 +10,7 @@ Me llamo ***Érica*** y soy profesora de 3 de la ESO
 - Lista2
 - Lista3
 
-+ Enum1
-+ Enum2
-+ Enum3
+1. Enum1
+2. Enum2
+3. Enum3
 
