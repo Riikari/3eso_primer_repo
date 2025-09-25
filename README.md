@@ -5,3 +5,12 @@ Repositorio creado en clase de CyR en 3 de la ESO en el **IES José de Mora**
 Me llamo ***Érica*** y soy profesora de 3 de la ESO
 
 > Esto es una cita.
+
+- Lista1
+- Lista2
+- Lista3
+
++ Enum1
++ Enum2
++ Enum3
+
