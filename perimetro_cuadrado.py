@@ -1,6 +1,6 @@
-altura = 3
-base = 7
+lado1 = 8
+lado2 = 15
 
-perimetro = 2*base + 2*altura
+perimetro = 2*lado1 + 2*lado2
 
-print("El perímetro del cuadrado es", perimetro)
+print("El perímetro del cuadrilátero de lado 8 y 15 es", perimetro)
